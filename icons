@@ -1,0 +1,28 @@
+<!-- أنشئ ملف create-icons.html -->
+<!DOCTYPE html>
+<html>
+<body>
+<canvas id="canvas" width="512" height="512"></canvas>
+<script>
+const canvas = document.getElementById('canvas');
+const ctx = canvas.getContext('2d');
+
+// خلفية
+ctx.fillStyle = '#4a00e0';
+ctx.fillRect(0, 0, 512, 512);
+
+// كتابة
+ctx.fillStyle = 'white';
+ctx.font = 'bold 180px Arial';
+ctx.textAlign = 'center';
+ctx.textBaseline = 'middle';
+ctx.fillText('و', 256, 256);
+
+// حفظ كصورة
+const link = document.createElement('a');
+link.download = 'icon-512x512.png';
+link.href = canvas.toDataURL();
+link.click();
+</script>
+</body>
+</html>
